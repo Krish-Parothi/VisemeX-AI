@@ -26,6 +26,11 @@ client/next-env.d.ts
 *.log
 .env
 .env.*
+!.env.example
+
+# Model weights and temporary uploads
+server/models/
+server/tmp/
 
 # OS and Editor
 .DS_Store
