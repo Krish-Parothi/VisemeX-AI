@@ -11,17 +11,15 @@ env/
 *.egg-info/
 dist/
 build/
+.pytest_cache/
 
-# Media and Processed Uploads
-backend/data/uploads/*
-!backend/data/uploads/.gitkeep
-backend/data/processed/*
-!backend/data/processed/.gitkeep
-
-# Node / Frontend
+# Node / Client (Next.js)
 node_modules/
-frontend/node_modules/
-frontend/dist/
+client/node_modules/
+client/.next/
+client/out/
+client/next-env.d.ts
+*.tsbuildinfo
 *.local
 
 # Logs and Environment
